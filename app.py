@@ -73,8 +73,10 @@ def load_data():
 
 
 # VULNERABILITY 7: Hardcoded credentials
+import os
+
 DATABASE_USERNAME = "admin"
-DATABASE_PASSWORD = "admin123"
+DATABASE_PASSWORD = os.getenv("DATABASE_PASSWORD")
 
 
 -    app.run(host="0.0.0.0", debug=True)
